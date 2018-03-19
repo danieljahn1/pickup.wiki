@@ -5,7 +5,8 @@ PickUp was created using CSS, Bootstrap, React JS and Redux.
 
 ## Components
 * [Redux](https://github.com/danieljahn1/pickup/wiki/Redux)
-* Home
+* [Home Page](https://github.com/danieljahn1/pickup/wiki/Home-Page)
+* Container
 * Sign Up
 * Sign In
 * Navigation Menus
