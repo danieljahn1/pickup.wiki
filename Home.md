@@ -4,7 +4,7 @@ PickUp is the site that allows people to find or create events to play in for th
 PickUp was created using CSS, Bootstrap, React JS and Redux.
 
 ## Components
-* Redux
+* [Redux](https://github.com/danieljahn1/pickup/wiki/Redux)
 * Home
 * Sign Up
 * Sign In
