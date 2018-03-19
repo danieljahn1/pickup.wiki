@@ -1,0 +1,15 @@
+## About
+PickUp is the site that allows people to find or create events to play in for their favorite sports. The intent is to create a social gathering for individuals of similar backgrounds and interests to meet other people and partake in friendly competition.
+
+PickUp was created using CSS, Bootstrap, React JS and Redux.
+
+## Components
+* Redux
+* Home
+* Sign Up
+* Sign In
+* Navigation Menus
+* Event List
+* Event Details
+* User Profile
+
