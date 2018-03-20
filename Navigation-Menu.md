@@ -24,6 +24,7 @@ render() {
         }
     }
 ```
+
 ### Nav-anon
 The anonymous menu displays view events, create events, sign in and sign up.
 
@@ -74,4 +75,25 @@ userAuth() {
     }
 ```
 
+### Nav-known
+The nav known menu displays view events, create events, view profile and log out buttons.
 
+The logout button removes the user from the loggedInUser array from Redux and leaves it empty until the next user login.
+
+```
+<Link to="/"><button type="button" className="btn btn-success pull-right" onClick={this.logout.bind(this)}>LOG OUT, {this.props.loggedInUser[0].email} ?</button></Link>
+
+logout() {
+        var loggedInUserCopy = this.props.loggedInUser.slice();
+        loggedInUserCopy.splice(0, 1);
+        this.props.sendToRedux(loggedInUserCopy);
+        this.props.history.push("/signup");
+    }
+
+const mapDispatchToProps = dispatch => {
+    return {
+        sendToRedux: logOutUser => dispatch(userLogOut(logOutUser)),
+    }
+}
+
+```
