@@ -8,7 +8,7 @@ PickUp was created using CSS, Bootstrap, React JS and Redux.
 * [Home Page](https://github.com/danieljahn1/pickup/wiki/Home-Page)
 * [Container](https://github.com/danieljahn1/pickup/wiki/Container)
 * [Sign Up](https://github.com/danieljahn1/pickup/wiki/Sign-Up)
-* Sign In
+* [Sign In](https://github.com/danieljahn1/pickup/wiki/Sign-In)
 * Navigation Menus
 * Event List
 * Event Details
